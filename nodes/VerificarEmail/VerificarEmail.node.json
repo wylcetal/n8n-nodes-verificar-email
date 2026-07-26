@@ -1,0 +1,20 @@
+{
+	"node": "n8n-nodes-verificaremail.verificarEmail",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": [
+		"Miscellaneous"
+	],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://emailable.com/docs/api"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/wylcetal/n8n-nodes-verificaremail#readme"
+			}
+		]
+	}
+}
