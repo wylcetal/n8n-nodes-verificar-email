@@ -9,7 +9,7 @@ import type {
 export class VerificarEmailApi implements ICredentialType {
 	name = 'verificarEmailApi';
 	displayName = 'Verificar Email API';
-	icon: Icon = 'file:email.svg';
+	icon: Icon = { light: 'file:email.svg', dark: 'file:email.dark.svg' };
 	documentationUrl = 'https://emailable.com/docs/api';
 	properties: INodeProperties[] = [
 		{

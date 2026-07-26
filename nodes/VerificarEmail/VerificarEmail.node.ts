@@ -14,7 +14,7 @@ export class VerificarEmail implements INodeType {
 	description: INodeTypeDescription = {
 		displayName: 'Verificar Email',
 		name: 'verificarEmail',
-		icon: 'file:email.svg',
+		icon: { light: 'file:email.svg', dark: 'file:email.dark.svg' },
 		group: ['transform'],
 		version: 1,
 		subtitle: '={{$parameter["email"]}}',
