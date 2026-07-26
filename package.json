@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-verificaremail",
-	"version": "0.1.0",
+	"version": "0.2.0",
 	"description": "n8n community node to verify email addresses with the emailable.com API",
 	"license": "MIT",
 	"homepage": "https://github.com/wylcetal/n8n-nodes-verificar-email#readme",
