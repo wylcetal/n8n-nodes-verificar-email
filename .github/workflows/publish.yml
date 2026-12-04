@@ -75,7 +75,7 @@ jobs:
       contents: read
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       # This project uses pnpm (see the "packageManager" field in package.json).
       # pnpm must be installed before setup-node so that cache: 'pnpm' works.
